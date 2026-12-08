@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "content-calendar-planner"
+version = "0.1.0"
+description = "Plan a creator content calendar: topic library, publishing cadence, holiday awareness, gap analysis, Markdown/CSV plans."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "content-calendar-planner contributors" }]
+keywords = ["content-calendar", "publishing", "creator", "planning", "editorial"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
